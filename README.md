@@ -114,6 +114,7 @@ Model Context Protocol servers for phone verification in Claude, Cursor, and oth
 | [AgentSIM MCP](https://github.com/agentsimdev/agentsim-mcp) | AgentSIM | `provision_number`, `wait_for_otp`, `get_messages`, `release_number`, `list_numbers` | Real SIM numbers via MCP — Claude Code, Cursor, Windsurf. Remote option via `mcp.agentsim.dev` |
 | [JoltSMS MCP](https://github.com/rchanllc/joltsms-mcp-server) | JoltSMS (community) | `joltsms_provision_number`, `joltsms_wait_for_sms`, `joltsms_get_latest_otp` | Community MCP wrapper for JoltSMS real-SIM numbers |
 | [VirtualSMS MCP](https://github.com/virtualsms-io/mcp-server) | VirtualSMS | `buy_number`, `wait_for_code`, `check_sms`, `cancel_order`, `swap_number` | Real SIM, 145+ countries, WebSocket push OTP |
+| [SMSBulk MCP](https://github.com/0xtolgadegen/smsbulk-mcp) | SMSBulk | `list_services`, `request_number`, `get_status`, `request_resend`, `cancel`, `complete` (18 tools total) | TypeScript, MIT. Virtual numbers for SMS verification in 190+ countries and OTP retrieval for AI agents. Per-order charges from the SMSBulk wallet; prices vary by service and country. Automatic refund if no code arrives. Experimental (v0.1); availability depends on stock. |
 
 ## SDKs & Client Libraries
 
